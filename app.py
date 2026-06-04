@@ -101,7 +101,7 @@ if len(uploaded_files) > 0:
             query,
             k=1
         )
-        page_number = results[0].metadata["page_label"] + 1
+        page_number = results[0].metadata["page_label"]
         source = results[0].metadata["source"]
 
        
